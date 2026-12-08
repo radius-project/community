@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://www.schemastore.org/github-workflow.json
+# ------------------------------------------------------------------------------
+# This file is synced from the radius-project/.github repository.
+# DO NOT EDIT MANUALLY - changes will be overwritten by the next sync.
+# Source: https://github.com/radius-project/.github
+# ------------------------------------------------------------------------------
+---
+name: Close stale pull requests
+
+on:
+  schedule:
+    - cron: 0 18 * * *
+
+permissions: {}
+
+jobs:
+  stale:
+    uses: radius-project/.github/.github/workflows/__close-stale-prs.yml@main
+    permissions:
+      pull-requests: write
